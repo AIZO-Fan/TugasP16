@@ -1,0 +1,22 @@
+[
+  {
+    "noKK": "3272071604130001",
+    "kepalaKeluarga": "HJ ROPIAH",
+    "alamat": "Jl. RA KOSASIH No. 316",
+    "rt": "001",
+    "rw": "009",
+    "kelurahan": "CIBEURUM HILIR",
+    "kecamatan": "CIBEURUM",
+    "anggota": [
+      {
+        "nik": "1606027098500001",
+        "nama": "HJ ROPIAH",
+        "jenisKelamin": "PEREMPUAH",
+        "tanggalLahir": "10-12-1947",
+        "hubunganKeluarga": "Kepala Keluarga",
+        "agama": "Islam",
+        "pekerjaan": "Mengurus Rumah Tangga"
+      }
+    ]
+  }
+]
